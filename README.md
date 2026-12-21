@@ -1,4 +1,4 @@
-# 12月14日 | Free Trojan Node节点订阅每天更新21.9M/S免费节点订阅链接  更新时间 2026-12-14 10:55:39
+# 12月21日 | Free Trojan Node节点订阅每天更新20.1M/S免费节点订阅链接  更新时间 2026-12-21 12:14:55
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://freetrojannode.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://freetrojannode.github.io/uploads/2026/12/0-20261214.yaml
-- https://freetrojannode.github.io/uploads/2026/12/1-20261214.yaml
-- https://freetrojannode.github.io/uploads/2026/12/2-20261214.yaml
-- https://freetrojannode.github.io/uploads/2026/12/3-20261214.yaml
-- https://freetrojannode.github.io/uploads/2026/12/4-20261214.yaml
+- https://freetrojannode.github.io/uploads/2026/12/0-20261221.yaml
+- https://freetrojannode.github.io/uploads/2026/12/1-20261221.yaml
+- https://freetrojannode.github.io/uploads/2026/12/2-20261221.yaml
+- https://freetrojannode.github.io/uploads/2026/12/3-20261221.yaml
+- https://freetrojannode.github.io/uploads/2026/12/4-20261221.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://freetrojannode.github.io/uploads/2026/12/0-20261214.txt
-- https://freetrojannode.github.io/uploads/2026/12/1-20261214.txt
-- https://freetrojannode.github.io/uploads/2026/12/2-20261214.txt
-- https://freetrojannode.github.io/uploads/2026/12/3-20261214.txt
-- https://freetrojannode.github.io/uploads/2026/12/4-20261214.txt
+- https://freetrojannode.github.io/uploads/2026/12/0-20261221.txt
+- https://freetrojannode.github.io/uploads/2026/12/1-20261221.txt
+- https://freetrojannode.github.io/uploads/2026/12/2-20261221.txt
+- https://freetrojannode.github.io/uploads/2026/12/3-20261221.txt
+- https://freetrojannode.github.io/uploads/2026/12/4-20261221.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://freetrojannode.github.io/uploads/2026/12/20261214.json
+- https://freetrojannode.github.io/uploads/2026/12/20261221.json
 
 ## 更多Clash节点订阅 ：
 
